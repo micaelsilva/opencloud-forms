@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 
-export type Language = 'fr' | 'es' | 'de' | 'en'
-export const supportedLanguages: Language[] = ['fr', 'es', 'de', 'en']
+export type Language = 'fr' | 'es' | 'de' | 'en' | 'pt'
+export const supportedLanguages: Language[] = ['fr', 'es', 'de', 'en', 'pt']
 const catalogs = JSON.parse(
   readFileSync(new URL('../l10n/translations.json', import.meta.url), 'utf8')
 ) as Record<string, Record<string, string | string[]>>

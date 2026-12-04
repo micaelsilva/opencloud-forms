@@ -38,7 +38,7 @@ export default defineWebApplication({
           createFileHandler: ({ fileName, space, currentFolder }) => {
             const form = createForm(fileName.replace(/\.ocform$/, ''))
             const locale = gettext.current.toLowerCase().split(/[-_]/)[0]
-            form.settings.spreadsheetLanguage = ['fr', 'es', 'de', 'en'].includes(locale)
+            form.settings.spreadsheetLanguage = ['fr', 'es', 'de', 'en', 'pt'].includes(locale)
               ? (locale as FormLanguage)
               : 'fr'
             return clientService.webdav.putFileContents(space, {

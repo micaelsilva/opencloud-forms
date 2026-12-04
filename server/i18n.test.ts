@@ -15,7 +15,7 @@ test('negotiates regional languages, quality weights and explicit overrides', ()
   assert.equal(selectLanguage('ja'), 'fr')
 })
 
-for (const language of ['fr', 'es', 'de'] as const) {
+for (const language of ['fr', 'es', 'de', 'pt'] as const) {
   test(`public page and spreadsheet use ${language} translations`, () => {
     const page = publicPage(language)
     assert.match(page, new RegExp(`<html lang="${language}">`))

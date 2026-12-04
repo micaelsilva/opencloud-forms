@@ -60,7 +60,7 @@ export interface FormField {
   destinationFolderId?: string
 }
 
-export type FormLanguage = 'fr' | 'es' | 'de' | 'en'
+export type FormLanguage = 'fr' | 'es' | 'de' | 'en' | 'pt'
 
 export interface FormSettings {
   spreadsheetLanguage: FormLanguage
